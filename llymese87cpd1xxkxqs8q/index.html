@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Пропозиція POS Vector для вас</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#171C24;--text:#3A3E45;--muted:#6B7280;--bg:#F7F8FA;--card:#FFFFFF;--line:#E3E6EB;
+  --blue:#0093D0;--blue-d:#0078AB;--yellow:#F4F43C;--ok:#1F8A4C;--font:"Inter",Roboto,Arial,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.55 var(--font)}
+h1,h2,h3{color:var(--ink);margin:0}
+img{max-width:100%;display:block}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+a{color:var(--blue-d)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.top{background:var(--card);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px}
+.top img{height:30px;width:auto}
+.top span{font-size:13px;color:var(--muted);text-align:right}
+.hero{padding:28px 0 4px}
+.hero .grid{display:grid;gap:24px;align-items:center}
+.hero .greet{font-size:clamp(19px,2.4vw,23px);font-weight:700;color:var(--ink);margin:16px 0 0}
+.hero h1{font-size:clamp(28px,4.6vw,44px);line-height:1.08;font-weight:800;letter-spacing:-.025em}
+.hero .lead{font-size:clamp(18px,2.2vw,21px);line-height:1.4;font-weight:600;color:var(--ink);margin:6px 0 0;max-width:30em;text-wrap:pretty}
+.hero .sub{font-size:16.5px;margin:12px 0 0;max-width:34em;text-wrap:pretty}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.facts li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:14px;font-weight:500;color:var(--ink)}
+.by{display:flex;gap:12px;align-items:center;margin-top:20px;font-size:14.5px}
+.ava{flex:0 0 44px;height:44px;border-radius:50%;background:var(--yellow);color:var(--ink);display:grid;place-items:center;font-weight:800}
+.by b{display:block;color:var(--ink)}
+.hero .shot{margin:0;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:12px}
+.hero .shot img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px}
+.hero .shot figcaption{font-size:13.5px;color:var(--muted);text-align:center;margin-top:8px}
+@media (min-width:860px){.hero{padding:44px 0 8px}.hero .grid{grid-template-columns:minmax(0,1fr) 360px;gap:48px}
+  .hero .shot img{aspect-ratio:auto;object-fit:contain;background:#fff}}
+.sec{padding:32px 0 0}
+.sec h2{font-size:clamp(21px,2.6vw,26px);font-weight:700;letter-spacing:-.01em;margin-bottom:16px}
+.heard{display:grid;gap:12px}
+.heard article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:grid;gap:10px;align-content:start}
+.heard h3{font-size:17px;font-weight:700;line-height:1.3}
+.heard .ans{display:flex;gap:10px;align-items:flex-start;border-top:1px dashed var(--line);padding-top:12px;font-size:15.5px}
+.heard .ans::before{content:"";flex:0 0 10px;height:10px;margin-top:7px;border-radius:50%;background:var(--ok)}
+@media (min-width:860px){.heard{grid-template-columns:repeat(3,1fr)}}
+.tiers{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.tier{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;align-items:start;position:relative}
+.tier img{border-radius:10px;background:#fff;aspect-ratio:1/1;object-fit:contain;width:100%}
+.tier .lvl{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.tier h3{font-size:18px;font-weight:700;line-height:1.25;margin:3px 0 8px}
+.tier ul{margin:0;padding-left:18px;font-size:14.5px;display:grid;gap:4px}
+.tier .why{font-size:15px;margin:0 0 10px}
+.price{margin-top:14px;font-variant-numeric:tabular-nums}
+.price .m{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.price b{font-size:30px;line-height:1.05;font-weight:800;color:var(--ink);letter-spacing:-.02em}
+.price .m span{font-size:15px;font-weight:600;color:var(--ink)}
+.price .full{font-size:13.5px;color:var(--muted);margin-top:5px}
+.price .full strong{color:var(--ink);font-weight:700;font-size:15px;white-space:nowrap}
+.tier.rec{border:2px solid var(--ink)}
+.tier .badge{position:absolute;top:-12px;left:16px;background:var(--yellow);color:var(--ink);font-size:12.5px;font-weight:700;padding:3px 12px;border-radius:999px}
+@media (max-width:420px){.tier{grid-template-columns:88px minmax(0,1fr);gap:12px}}
+@media (min-width:860px){.tier{grid-template-columns:1fr;grid-template-rows:auto 1fr;padding:20px}.tier img{max-width:220px;margin:0 auto}
+  .tier>div{display:flex;flex-direction:column;height:100%}.tier .price{margin-top:auto;padding-top:14px}}
+.gain{margin-top:36px;background:#FFFBD1;border-top:4px solid var(--yellow);border-bottom:1px solid #EFE9A6;padding:34px 0 38px}
+.gain h2{font-size:clamp(22px,2.8vw,28px);font-weight:800;letter-spacing:-.015em;margin-bottom:6px}
+.gain .lede{margin:0 0 20px;font-size:16px;max-width:38em}
+.incl{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.incl article{background:var(--card);border-radius:16px;padding:18px;display:grid;gap:10px;align-content:start;box-shadow:0 1px 0 #E9E3A0,0 8px 20px -14px rgba(23,28,36,.35)}
+.incl .ic{width:52px;height:52px;border-radius:14px;background:var(--ink);display:grid;place-items:center}
+.incl .ic svg{width:28px;height:28px;stroke:var(--yellow);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.incl .big{font-size:26px;line-height:1.05;font-weight:800;color:var(--ink);letter-spacing:-.02em}
+.incl .big small{display:block;font-size:13.5px;font-weight:600;letter-spacing:0;color:var(--text);margin-top:4px}
+.incl h3{font-size:16px;font-weight:700}
+.incl p{margin:0;font-size:14.5px}
+.pb{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-top:16px}
+.pb article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.pb .big:empty{display:none}
+.pb .big{font-size:26px;font-weight:800;color:var(--ink);line-height:1.1}
+.pb .big small{display:block;font-size:13px;font-weight:600;color:var(--muted);margin-top:4px}
+.pb h3{margin:10px 0 4px;font-size:16px}
+.pb p{margin:0;font-size:14.5px}
+.pb-note{margin-top:14px;font-size:15px}
+.steps{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;gap:10px}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px 14px 58px;position:relative;font-size:15px}
+.steps li::before{content:counter(s);position:absolute;left:16px;top:13px;width:28px;height:28px;border-radius:50%;background:var(--yellow);color:var(--ink);font-weight:800;display:grid;place-items:center}
+.steps b{display:block;color:var(--ink)}
+@media (min-width:860px){.steps{grid-template-columns:repeat(3,1fr)}}
+.compare{margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.compare h3{font-size:16px;margin-bottom:8px}
+.compare ul{margin:0;padding-left:18px;display:grid;gap:4px;font-size:15px}
+.paynote{margin:14px 0 0;font-size:15px}
+.tier .for{font-size:14px;font-weight:600;color:var(--blue-d);margin:-4px 0 8px}
+.tier .recwhy{font-size:13.5px;color:var(--muted);margin:0 0 8px}
+.price .plus{font-size:14px;font-weight:600;color:var(--ink);margin-top:4px}
+.cta{margin:28px 0 0;background:var(--ink);color:#fff;border-radius:18px;padding:clamp(20px,3vw,32px);display:grid;gap:14px}
+.cta h2{color:#fff;font-size:clamp(20px,2.6vw,26px);max-width:24em}
+.cta .sum{font-size:15px;color:#D7DAE0}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{border:0;border-radius:12px;padding:13px 18px;font-weight:700;font-size:16px;text-decoration:none;display:inline-block}
+.btn.primary{background:var(--blue);color:#fff}
+.btn.primary:hover{background:var(--blue-d)}
+.btn.ghost{background:transparent;color:#fff;border:1px solid #4A5160}
+.mgr{display:flex;gap:12px;align-items:center;border-top:1px solid #2C3340;padding-top:14px;font-size:14.5px;color:#D7DAE0}
+.mgr b{color:#fff;display:block}
+.foot{padding:18px 0 34px;font-size:12.5px;color:var(--muted)}
+@media print{.btns{display:none}body{background:#fff}.cta{break-inside:avoid}.tier,.heard article,.incl article,.pb article{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <img src="img/logo.png" alt="POS Vector">
+</div></header>
+
+<section class="hero"><div class="wrap"><div class="grid">
+  <div>
+    <h1>Каса, ваги і принтер цінників для продуктового магазину: два комплекти для порівняння</h1>
+    <p class="greet">Пані Світлано,</p>
+    <p class="lead">Дякую, що знову обираєте POS Vector. Ви вже працюєте на нашому обладнанні в одному магазині. Після нашої розмови 9 грудня я зібрав два повні комплекти з актуальними цінами, щоб ви могли порівняти їх і обрати.</p>
+    <p class="sub">Каса Agnessa — той самий монітор, про який ви питали, — доступніший із двох комплектів, з великим екраном. Каса SHIVA має більше пам&#x27;яті, а принтер чеків і сканер у неї вже в комплекті.</p>
+    <ul class="facts"><li>Комплект від 2 873 грн на місяць</li><li>Два повні комплекти з актуальними цінами можна порівняти поруч</li><li>Базу з вашої теперішньої каси наша техпідтримка перенесе на нову безкоштовно</li></ul>
+    <div class="by"><div class="ava" aria-hidden="true">І</div><div><b>Ігор, ваш менеджер POS Vector</b>Відповім у Viber у робочий час, щодня 9:00–18:00</div></div>
+  </div>
+  <figure class="shot"><img src="img/scene-produkty.jpg" alt="Каса, ваги і цінники для продуктового магазину"><figcaption>Каса, ваги і цінники для продуктового магазину</figcaption></figure>
+</div></div></section>
+
+<section class="sec"><div class="wrap">
+  <h2>Що для вас важливо і як ми це вирішимо</h2>
+  <div class="heard"><article><h3>Ціни змінилися, і обирати доводиться заново</h3><div class="ans"><div>Ви бачите повну суму кожного комплекту й обираєте спокійно, бо обидва варіанти зібрані на одній сторінці з актуальними цінами. Зібрав їх я, а якщо щось у складі захочете змінити, перерахую.</div></div></article><article><h3>Нова каса дорожча за ту, що ви брали раніше</h3><div class="ans"><div>Тих моделей уже не випускають, а Agnessa зараз одна з найдоступніших у нас. За цю суму ви отримуєте великий сенсорний екран і процесор Intel Core i5. Суму можна розбити на частини від Монобанку або ПриватБанку на строк до 12 місяців. Оформити частини допоможу я.</div></div></article><article><h3>Каса прив&#x27;язана до одного магазину</h3><div class="ans"><div>Термінал працює як звичайний комп&#x27;ютер, тож за потреби його можна переставити в інший магазин. Базу під потрібний магазин перенесе наша техпідтримка.</div></div></article></div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <h2>Два комплекти для порівняння</h2>
+  <div class="tiers"><article class="tier rec"><span class="badge">Радимо вам</span><img src="img/kit-agnessa.jpg" alt="Комплект з касою Agnessa"><div><div class="lvl">Варіант 1</div><h3>Комплект з касою Agnessa</h3><p class="for">Обирайте, якщо хочете найдоступніший комплект і великий екран на касі.</p><p class="recwhy">бо ви шукали найдоступніший варіант</p><p class="why">Саме цей склад ми зібрали з вами в розмові 9 грудня: каса, принтер чеків, сканер, принтер цінників і ваги.</p><ul><li>Каса (монітор) — POS-термінал Agnessa, 15,6 дюйма, 8/64 ГБ, Intel Core i5, Windows — великий сенсорний екран для щоденної роботи</li><li>Принтер чеків — H58, USB, 58 мм — чек покупцеві; автообрізувач вам не потрібен</li><li>Сканер штрихкоду — MC-300L на підставці — щоб пробивати товар сканом; звичайного 1D-сканера вистачає, бо акцизний товар ви не скануєте</li><li>Принтер етикеток — PS-HL80 — друк цінників на полиці</li><li>Ваги — VAGAR VP-N 6/15 LED — настільні, як ви просили, стійка не потрібна</li><li>Кабель USB на RS232 — щоб ваги передавали вагу на касу</li></ul><div class="price"><div class="m"><b>від 2 873 грн</b><span>на місяць</span></div><div class="full">12 платежів без переплат · повна ціна <strong>34 467 грн</strong></div></div></div></article><article class="tier"><img src="img/shiva.jpg" alt="Комплект з касою SHIVA 5-в-1"><div><div class="lvl">Варіант 2</div><h3>Комплект з касою SHIVA 5-в-1</h3><p class="for">Обирайте, якщо вам важливі більша пам&#x27;ять і менше окремих пристроїв на касі.</p><p class="why">Цей варіант я запропонував, коли ви спитали про касу з більшою пам&#x27;яттю. До каси SHIVA додав ті самі ваги й принтер цінників, щоб комплекти можна було порівняти.</p><ul><li>Каса (монітор) — SHIVA POS 5-в-1 з терміналом Selena, екран 11,6 дюйма, 8/128 ГБ, Intel Core i3, Windows — більше пам&#x27;яті, як ви просили</li><li>Принтер чеків і сканер 1D — вбудований принтер 58 мм і сканер у комплекті SHIVA — менше окремих пристроїв на касі</li><li>Тримач для сканера й банківського термінала — у комплекті SHIVA — банківський термінал стоїть поруч із касою</li><li>Принтер етикеток — PS-HL80 — друк цінників на полиці</li><li>Ваги — VAGAR VP-N 6/15 LED — настільні, стійка не потрібна</li><li>Кабель USB на RS232 — щоб ваги передавали вагу на касу</li></ul><div class="price"><div class="m"><b>від 3 108 грн</b><span>на місяць</span></div><div class="plus">плюс 235 грн на місяць до варіанта 1</div><div class="full">12 платежів без переплат · повна ціна <strong>37 288 грн</strong></div></div></div></article></div>
+  <div class="compare"><h3>Чим відрізняються</h3><ul><li>Екран: в Agnessa він більший, у SHIVA помітно менший.</li><li>Процесор: в Agnessa Core i5, у SHIVA слабший Core i3.</li><li>Пам&#x27;ять і склад: у SHIVA накопичувач удвічі більший, а принтер чеків і сканер уже в комплекті каси; цей варіант дорожчий.</li></ul></div>
+  <p class="paynote">Оплатити можна на рахунок або накладеним платежем Новою поштою.</p>
+</div></section>
+
+<section class="gain"><div class="wrap">
+  <h2>З будь-яким варіантом ви отримуєте</h2>
+  <p class="lede">Окремо за налаштування, навчання і підмінний термінал платити не потрібно.</p>
+  <div class="incl">
+    <article>
+      <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+      <div class="big">12 місяців<small>гарантії на термінал</small></div>
+      <h3>Гарантія від виробника, а не від посередника</h3>
+      <p>POS Vector — наш власний бренд: термінали виготовляють на наше замовлення і за нашими вимогами, тому за гарантію і ремонт відповідаємо ми самі, у власному сервісному центрі. Термінали POS Vector обирають для своїх клієнтів розробники касових програм.</p>
+    </article>
+    <article>
+      <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 13v-1a8 8 0 0116 0v1"/><rect x="3" y="13" width="4" height="6" rx="1.5"/><rect x="17" y="13" width="4" height="6" rx="1.5"/><path d="M19 19c0 1.5-2 2.5-5 2.5"/></svg></div>
+      <div class="big">0 грн<small>за налаштування і навчання</small></div>
+      <h3>Налаштуємо і навчимо вас і продавців</h3>
+      <p>Після отримання обладнання віддалено встановимо програму, налаштуємо касове місце і навчимо вас та ваших працівників.</p>
+    </article>
+    <article>
+      <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8a8 8 0 0114-3l2 2"/><path d="M20 3v4h-4"/><path d="M20 16a8 8 0 01-14 3l-2-2"/><path d="M4 21v-4h4"/></svg></div>
+      <h3>Зламалося — дамо підмінний термінал</h3>
+      <p>Власний сервісний центр. Якщо щось станеться, на час ремонту дамо вам підмінний термінал, і ваша каса не стоятиме.</p>
+    </article>
+    <article>
+      <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/><path d="M8 10l2.5 2.5L16 7.5"/></svg></div>
+      <h3>Програму підберемо під вас, а не вас під програму</h3>
+      <p>Ви працюєте у своїй програмі, тож її роботу з новою касою перевіримо під час налаштування. Якщо вирішите викупити програму повністю, її ціну я назвав у розмові, і оплачується вона окремо від комплекту.</p>
+    </article>
+  </div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <h2>Що зміниться на касі з новим обладнанням</h2>
+  <div class="pb"><article><div class="big">Цінник<small>з принтера</small></div><h3>Цінники друкуєте самі</h3><p>Коли змінюєте ціну, принтер етикеток друкує новий цінник зі штрихкодом прямо з каси.</p></article><article><div class="big">Вага<small>у чеку</small></div><h3>Вагу каса бере з ваг</h3><p>Ваги під&#x27;єднані до каси кабелем, тож продавцю не треба вводити вагу вручну.</p></article><article><div class="big">Скан<small>штрихкоду</small></div><h3>Товар потрапляє в чек сканом</h3><p>Сканер на підставці зчитує штрихкод, і продавцю не треба шукати товар у списку.</p></article><article><div class="big">Екран<small>сенсорний</small></div><h3>Кнопки каси добре видно</h3><p>На сенсорному екрані касир натискає кнопки програми пальцем.</p></article><article><div class="big">Чек<small>на папері</small></div><h3>Чек покупцеві з каси</h3><p>Принтер чеків стоїть поруч із касою і друкує чек, щойно покупець оплатив.</p></article></div>
+  
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <h2>Що буде після вашого повідомлення</h2>
+  <ol class="steps">
+    <li><b>Ви пишете мені у Viber</b>одним словом або рядком.</li>
+    <li><b>Узгоджуємо комплект і оплату</b>і відправляємо.</li>
+    <li><b>Підключаємося віддалено</b>налаштовуємо касу і навчаємо.</li>
+  </ol>
+</div></section>
+
+<section><div class="wrap">
+  <div class="cta">
+    <h2>Оберіть комплект — решту підготую я</h2>
+    <div class="sum">Напишіть одне слово — Agnessa чи SHIVA — і я оформлю замовлення. Щойно узгодимо з вами всі деталі (до 15:00) — відправимо того ж дня. Доставка зазвичай 2–3 дні.</div>
+    <div class="btns">
+      <a class="btn primary" href="viber://chat?number=%2B380638884336">Написати мені у Viber</a>
+      <button class="btn ghost" type="button" onclick="window.print()">Завантажити PDF</button>
+    </div>
+    <div class="mgr">
+      <div class="ava" aria-hidden="true">І</div>
+      <div>З повагою,<b>Ігор, ваш менеджер POS Vector</b>Viber: +380 63 888 43 36 · телефон: 0 800 337 356, щодня 9:00–18:00</div>
+    </div>
+  </div>
+</div></section>
+
+<div class="wrap foot">Оплата частинами — 12 платежів без переплат; точну суму щомісячного платежу покаже банк. Щойно узгодимо з вами всі деталі (до 15:00) — відправимо того ж дня. Доставка зазвичай 2–3 дні.</div>
+</body>
+</html>

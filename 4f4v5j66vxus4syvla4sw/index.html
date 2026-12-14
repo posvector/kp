@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Пропозиція POS Vector для вас</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#171C24;--text:#3A3E45;--muted:#6B7280;--bg:#F7F8FA;--card:#FFFFFF;--line:#E3E6EB;
+  --blue:#0093D0;--blue-d:#0078AB;--yellow:#F4F43C;--ok:#1F8A4C;--font:"Inter",Roboto,Arial,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.55 var(--font)}
+h1,h2,h3{color:var(--ink);margin:0}
+img{max-width:100%;display:block}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+a{color:var(--blue-d)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.top{background:var(--card);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px}
+.top img{height:30px;width:auto}
+.top span{font-size:13px;color:var(--muted);text-align:right}
+.hero{padding:28px 0 4px}
+.hero .grid{display:grid;gap:24px;align-items:center}
+.hero .greet{font-size:clamp(19px,2.4vw,23px);font-weight:700;color:var(--ink);margin:16px 0 0}
+.hero h1{font-size:clamp(28px,4.6vw,44px);line-height:1.08;font-weight:800;letter-spacing:-.025em}
+.hero .lead{font-size:clamp(18px,2.2vw,21px);line-height:1.4;font-weight:600;color:var(--ink);margin:6px 0 0;max-width:30em;text-wrap:pretty}
+.hero .sub{font-size:16.5px;margin:12px 0 0;max-width:34em;text-wrap:pretty}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.facts li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:14px;font-weight:500;color:var(--ink)}
+.by{display:flex;gap:12px;align-items:center;margin-top:20px;font-size:14.5px}
+.ava{flex:0 0 44px;height:44px;border-radius:50%;background:var(--yellow);color:var(--ink);display:grid;place-items:center;font-weight:800}
+.by b{display:block;color:var(--ink)}
+.hero .shot{margin:0;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:12px}
+.hero .shot img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px}
+.hero .shot figcaption{font-size:13.5px;color:var(--muted);text-align:center;margin-top:8px}
+@media (min-width:860px){.hero{padding:44px 0 8px}.hero .grid{grid-template-columns:minmax(0,1fr) 360px;gap:48px}
+  .hero .shot img{aspect-ratio:auto;object-fit:contain;background:#fff}}
+.sec{padding:32px 0 0}
+.sec h2{font-size:clamp(21px,2.6vw,26px);font-weight:700;letter-spacing:-.01em;margin-bottom:16px}
+.heard{display:grid;gap:12px}
+.heard article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:grid;gap:10px;align-content:start}
+.heard h3{font-size:17px;font-weight:700;line-height:1.3}
+.heard .ans{display:flex;gap:10px;align-items:flex-start;border-top:1px dashed var(--line);padding-top:12px;font-size:15.5px}
+.heard .ans::before{content:"";flex:0 0 10px;height:10px;margin-top:7px;border-radius:50%;background:var(--ok)}
+@media (min-width:860px){.heard{grid-template-columns:repeat(3,1fr)}}
+.tiers{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.tier{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;align-items:start;position:relative}
+.tier img{border-radius:10px;background:#fff;aspect-ratio:1/1;object-fit:contain;width:100%}
+.tier .lvl{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.tier h3{font-size:18px;font-weight:700;line-height:1.25;margin:3px 0 8px}
+.tier ul{margin:0;padding-left:18px;font-size:14.5px;display:grid;gap:4px}
+.tier .why{font-size:15px;margin:0 0 10px}
+.price{margin-top:14px;font-variant-numeric:tabular-nums}
+.price .m{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.price b{font-size:30px;line-height:1.05;font-weight:800;color:var(--ink);letter-spacing:-.02em}
+.price .m span{font-size:15px;font-weight:600;color:var(--ink)}
+.price .full{font-size:13.5px;color:var(--muted);margin-top:5px}
+.price .full strong{color:var(--ink);font-weight:700;font-size:15px;white-space:nowrap}
+.tier.rec{border:2px solid var(--ink)}
+.tier .badge{position:absolute;top:-12px;left:16px;background:var(--yellow);color:var(--ink);font-size:12.5px;font-weight:700;padding:3px 12px;border-radius:999px}
+@media (max-width:420px){.tier{grid-template-columns:88px minmax(0,1fr);gap:12px}}
+@media (min-width:860px){.tier{grid-template-columns:1fr;grid-template-rows:auto 1fr;padding:20px}.tier img{max-width:220px;margin:0 auto}
+  .tier>div{display:flex;flex-direction:column;height:100%}.tier .price{margin-top:auto;padding-top:14px}}
+.gain{margin-top:36px;background:#FFFBD1;border-top:4px solid var(--yellow);border-bottom:1px solid #EFE9A6;padding:34px 0 38px}
+.gain h2{font-size:clamp(22px,2.8vw,28px);font-weight:800;letter-spacing:-.015em;margin-bottom:6px}
+.gain .lede{margin:0 0 20px;font-size:16px;max-width:38em}
+.incl{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.incl article{background:var(--card);border-radius:16px;padding:18px;display:grid;gap:10px;align-content:start;box-shadow:0 1px 0 #E9E3A0,0 8px 20px -14px rgba(23,28,36,.35)}
+.incl .ic{width:52px;height:52px;border-radius:14px;background:var(--ink);display:grid;place-items:center}
+.incl .ic svg{width:28px;height:28px;stroke:var(--yellow);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.incl .big{font-size:26px;line-height:1.05;font-weight:800;color:var(--ink);letter-spacing:-.02em}
+.incl .big small{display:block;font-size:13.5px;font-weight:600;letter-spacing:0;color:var(--text);margin-top:4px}
+.incl h3{font-size:16px;font-weight:700}
+.incl p{margin:0;font-size:14.5px}
+.pb{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-top:16px}
+.pb article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.pb .big:empty{display:none}
+.pb .big{font-size:26px;font-weight:800;color:var(--ink);line-height:1.1}
+.pb .big small{display:block;font-size:13px;font-weight:600;color:var(--muted);margin-top:4px}
+.pb h3{margin:10px 0 4px;font-size:16px}
+.pb p{margin:0;font-size:14.5px}
+.pb-note{margin-top:14px;font-size:15px}
+.steps{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;gap:10px}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px 14px 58px;position:relative;font-size:15px}
+.steps li::before{content:counter(s);position:absolute;left:16px;top:13px;width:28px;height:28px;border-radius:50%;background:var(--yellow);color:var(--ink);font-weight:800;display:grid;place-items:center}
+.steps b{display:block;color:var(--ink)}
+@media (min-width:860px){.steps{grid-template-columns:repeat(3,1fr)}}
+.compare{margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.compare h3{font-size:16px;margin-bottom:8px}
+.compare ul{margin:0;padding-left:18px;display:grid;gap:4px;font-size:15px}
+.paynote{margin:14px 0 0;font-size:15px}
+.tier .for{font-size:14px;font-weight:600;color:var(--blue-d);margin:-4px 0 8px}
+.tier .recwhy{font-size:13.5px;color:var(--muted);margin:0 0 8px}
+.price .plus{font-size:14px;font-weight:600;color:var(--ink);margin-top:4px}
+.cta{margin:28px 0 0;background:var(--ink);color:#fff;border-radius:18px;padding:clamp(20px,3vw,32px);display:grid;gap:14px}
+.cta h2{color:#fff;font-size:clamp(20px,2.6vw,26px);max-width:24em}
+.cta .sum{font-size:15px;color:#D7DAE0}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{border:0;border-radius:12px;padding:13px 18px;font-weight:700;font-size:16px;text-decoration:none;display:inline-block}
+.btn.primary{background:var(--blue);color:#fff}
+.btn.primary:hover{background:var(--blue-d)}
+.btn.ghost{background:transparent;color:#fff;border:1px solid #4A5160}
+.mgr{display:flex;gap:12px;align-items:center;border-top:1px solid #2C3340;padding-top:14px;font-size:14.5px;color:#D7DAE0}
+.mgr b{color:#fff;display:block}
+.foot{padding:18px 0 34px;font-size:12.5px;color:var(--muted)}
+@media print{.btns{display:none}body{background:#fff}.cta{break-inside:avoid}.tier,.heard article,.incl article,.pb article{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <img src="img/logo.png" alt="POS Vector">
+</div></header>
+
+<section class="hero"><div class="wrap"><div class="grid">
+  <div>
+    <h1>Каса, кухонний принтер і виклик офіціанта для кафе на два поверхи</h1>
+    <p class="greet">Максиме,</p>
+    <p class="lead">Ваше кафе на два поверхи з баром, піцою, гарячим і холодним цехом готується до відкриття. Після нашої розмови 10 грудня я зібрав комплект, з якого зручно почати і який легко показати власнику.</p>
+    <p class="sub">Скільки кас ставити, залежить від планування: для старту вистачить однієї каси біля бару, а другу додамо, коли власник визначиться, де буде вхід. Ваги, принтер етикеток і систему виклику офіціанта я додав попередньо — приберемо, якщо не знадобляться.</p>
+    <ul class="facts"><li>Комплект від 5 016 грн на місяць</li><li>Для старту вистачить однієї каси біля бару, другу додамо, коли власник затвердить планування</li><li>На перший час, поки персонал звикає, наша техпідтримка на зв&#x27;язку і підкаже з програмою та обладнанням</li></ul>
+    <div class="by"><div class="ava" aria-hidden="true">Д</div><div><b>Дмитро, ваш менеджер POS Vector</b>Відповім у Viber у робочий час, щодня 9:00–18:00</div></div>
+  </div>
+  <figure class="shot"><img src="img/scene-fabian.jpg" alt="POS-термінал Fabian на барній стійці"><figcaption>POS-термінал Fabian на барній стійці</figcaption></figure>
+</div></div></section>
+
+<section class="sec"><div class="wrap">
+  <h2>Що для вас важливо і як ми це вирішимо</h2>
+  <div class="heard"><article><h3>Два поверхи, бар і кухня — треба зрозуміти, скільки кас і де їх ставити</h3><div class="ans"><div>Почнемо з однієї каси біля бару на першому поверсі: там і розрахунок, і продаж напоїв. Коли власник покаже планування, я підкажу, чи потрібна друга каса, і додам її в комплект.</div></div></article><article><h3>Замовлення з залу мають чітко доходити до кухні і печі для піци</h3><div class="ans"><div>Касир вносить замовлення в Poster — кухонний принтер H801 по Wi-Fi друкує його на кухні. Наша техпідтримка налаштує, які страви йдуть на кухню, а які лишаються на барі.</div></div></article><article><h3>Важливо розуміти, що і куди підключати</h3><div class="ans"><div>Розбиратися з кабелями самостійно не доведеться: після отримання обладнання ми віддалено під&#x27;єднаємо його до Poster і навчимо персонал працювати на касі.</div></div></article></div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <h2>Комплект для вашого кафе</h2>
+  <div class="tiers"><article class="tier"><img src="img/fabian.jpg" alt="Комплект для старту кафе"><div><div class="lvl">Варіант 1</div><h3>Комплект для старту кафе</h3><p class="for">Обирайте, якщо хочете почати з однієї каси біля бару і додати другу пізніше</p><p class="why">Каса, друк чеків і замовлення на кухню працюють з Poster, а виклик офіціанта — окрема система кнопок і пейджера для другого поверху.</p><ul><li>Каса — POS-термінал Fabian 15,6 дюйма, Windows, 8/128 ГБ — на ньому працює Poster: замовлення, оплати, склад</li><li>Друк чеків гостям — принтер чеків E803ALL (USB, Ethernet, Wi-Fi, Bluetooth) — ставиться біля бару, під&#x27;єднується як зручно</li><li>Замовлення на кухню — кухонний принтер H801 Wi-Fi — щоб кухар і піцайоло отримували замовлення на папері, як ви й хотіли</li><li>Приймання товару і продаж на барі — сканер штрихкодів DS6510B із зарядною базою — зчитує штрихкоди алкоголю та продуктів</li><li>Виклик офіціанта — три кнопки Fashion і пейджер-годинник Real — гість натискає кнопку на другому поверсі, офіціант бачить виклик на годиннику (додано попередньо)</li><li>Зважування — ваги Промприлад ВТА-60 з Ethernet — для вагових продуктів (додано попередньо)</li><li>Етикетки — принтер етикеток PS-HQ480 і рулон етикеток 40×25 мм — для цінників і штрихкодів на товар (додано попередньо)</li><li>Витратні матеріали — чекова стрічка 80 мм, 8 рулонів — на перші тижні роботи</li></ul><div class="price"><div class="m"><b>від 5 016 грн</b><span>на місяць</span></div><div class="full">12 платежів без переплат · повна ціна <strong>60 185 грн</strong></div></div></div></article></div>
+  
+  <p class="paynote">Якщо купуєте за грантові кошти, допоможу правильно подати обладнання в заявці.</p>
+</div></section>
+
+<section class="gain"><div class="wrap">
+  <h2>З цим комплектом ви отримуєте</h2>
+  <p class="lede">Окремо за налаштування, навчання і підмінний термінал платити не потрібно.</p>
+  <div class="incl">
+    <article>
+      <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+      <div class="big">12 місяців<small>гарантії на термінал</small></div>
+      <h3>Гарантія від виробника, а не від посередника</h3>
+      <p>POS Vector — наш власний бренд: термінали виготовляють на наше замовлення і за нашими вимогами, тому за гарантію і ремонт відповідаємо ми самі, у власному сервісному центрі. Термінали POS Vector обирають для своїх клієнтів розробники касових програм.</p>
+    </article>
+    <article>
+      <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 13v-1a8 8 0 0116 0v1"/><rect x="3" y="13" width="4" height="6" rx="1.5"/><rect x="17" y="13" width="4" height="6" rx="1.5"/><path d="M19 19c0 1.5-2 2.5-5 2.5"/></svg></div>
+      <div class="big">0 грн<small>за налаштування і навчання</small></div>
+      <h3>Налаштуємо і навчимо вас і продавців</h3>
+      <p>Після отримання обладнання віддалено встановимо програму, налаштуємо касове місце і навчимо вас та ваших працівників.</p>
+    </article>
+    <article>
+      <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8a8 8 0 0114-3l2 2"/><path d="M20 3v4h-4"/><path d="M20 16a8 8 0 01-14 3l-2-2"/><path d="M4 21v-4h4"/></svg></div>
+      <h3>Зламалося — дамо підмінний термінал</h3>
+      <p>Власний сервісний центр. Якщо щось станеться, на час ремонту дамо вам підмінний термінал, і ваша каса не стоятиме.</p>
+    </article>
+    <article>
+      <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/><path d="M8 10l2.5 2.5L16 7.5"/></svg></div>
+      <h3>Програму підберемо під вас, а не вас під програму</h3>
+      <p>Пропоную Poster — програму для кафе з кухнею і баром; матеріали про неї я надіслав у Viber. Програма оплачується окремо від комплекту за тарифом Poster — умови узгодимо разом із власником.</p>
+    </article>
+  </div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <h2>Як каса з програмою допомагає вашому бізнесу</h2>
+  <div class="pb"><article><div class="big">Кухня<small>друк замовлень</small></div><h3>Замовлення йде на кухню з каси</h3><p>Касир вносить замовлення, і кухонний принтер друкує його для кухаря чи піцайоло.</p></article><article><div class="big">Техкартки<small>на кожну страву</small></div><h3>Собівартість піци видно в програмі</h3><p>У Poster створюєте технологічні картки страв, і продукти списуються зі складу за рецептом.</p></article><article><div class="big">Склад<small>бар і кухня</small></div><h3>Залишки продуктів і алкоголю в одному місці</h3><p>Прихід товару скануєте сканером, а Poster веде залишки бару і кухні.</p></article><article><div class="big">Звіти<small>з телефону</small></div><h3>Власник бачить виторг, коли його немає в кафе</h3><p>Мобільний додаток Poster показує продажі та звіти власнику в будь-який момент.</p></article><article><div class="big">Каса<small>для персоналу</small></div><h3>Новому працівнику легко навчитися</h3><p>Екран каси складається з плиток із назвами страв, тож працівник одразу бачить, куди натиснути.</p></article></div>
+  
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <h2>Що буде після вашого повідомлення</h2>
+  <ol class="steps">
+    <li><b>Ви пишете мені у Viber</b>одним словом або рядком.</li>
+    <li><b>Узгоджуємо комплект і оплату</b>і відправляємо.</li>
+    <li><b>Підключаємося віддалено</b>налаштовуємо касу і навчаємо.</li>
+  </ol>
+</div></section>
+
+<section><div class="wrap">
+  <div class="cta">
+    <h2>Покажіть сторінку власнику — я підлаштую комплект під його планування</h2>
+    <div class="sum">Напишіть одним рядком, що прибрати або додати, — і я оновлю комплект. Щоб ціна не змінилася до відкриття, зафіксуємо її для вас — до трьох місяців.</div>
+    <div class="btns">
+      <a class="btn primary" href="viber://chat?number=%2B380638884336">Написати мені у Viber</a>
+      <button class="btn ghost" type="button" onclick="window.print()">Завантажити PDF</button>
+    </div>
+    <div class="mgr">
+      <div class="ava" aria-hidden="true">Д</div>
+      <div>З повагою,<b>Дмитро, ваш менеджер POS Vector</b>Viber: +380 63 888 43 36 · телефон: 0 800 337 356, щодня 9:00–18:00</div>
+    </div>
+  </div>
+</div></section>
+
+<div class="wrap foot">Оплата частинами — 12 платежів без переплат; точну суму щомісячного платежу покаже банк. Щойно узгодимо з вами всі деталі (до 15:00) — відправимо того ж дня. Доставка зазвичай 2–3 дні.</div>
+</body>
+</html>
